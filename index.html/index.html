@@ -3,321 +3,235 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DesignKit | Premium Design System Platform</title>
-  <meta name="description" content="DesignKit helps teams build, manage, and scale world-class design systems with AI-powered components, tokens, collaboration, and exports.">
+  <title>RICH MANANA | Futuristic Portfolio</title>
+  <meta
+    name="description"
+    content="A futuristic portfolio experience for Rich Manana, featuring immersive visuals, interactive projects, and premium web animation."
+  >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
-  <div class="page-shell">
+<body data-model-path="./assets/models/avatar.glb">
+  <div class="page-shell is-visible" id="pageShell">
+    <div class="cosmic-backdrop" aria-hidden="true">
+      <div class="space-image space-image-main"></div>
+      <div class="space-wash"></div>
+    </div>
+
     <header class="site-header">
-      <div class="container nav">
-        <a class="brand" href="#top" aria-label="DesignKit home">
-          <span class="brand-mark" aria-hidden="true"></span>
-          <span>DesignKit</span>
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#features">Features</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#testimonials">Testimonials</a>
-          <a href="#footer">Resources</a>
-        </nav>
-        <div class="nav-actions">
-          <a class="btn btn-secondary" href="#pricing">See Plans</a>
-          <a class="btn btn-primary" href="#footer">Start Free</a>
+      <nav class="glass-nav container" aria-label="Primary">
+        <a class="brand" href="#home">RM</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
         </div>
-      </div>
+      </nav>
     </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="container hero-grid">
-          <div data-reveal>
-            <div class="eyebrow">Design systems for fast-moving product teams</div>
-            <h1>Build a <span class="gradient-text">premium design system</span> that scales with every release.</h1>
-            <p class="hero-copy">
-              DesignKit gives designers and developers one place to manage tokens, document reusable UI,
-              generate components with AI, collaborate live, and ship consistent experiences across web and mobile.
+    <main>
+      <section class="hero-section section" id="home">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Portfolio</p>
+            <h1>RICH MANANA</h1>
+            <p class="hero-subtitle">Creative Developer | AI Builder | Digital Innovator</p>
+            <p class="hero-text">
+              I am Rich Manana, a developer focused on building thoughtful digital experiences that combine clean front-end design, practical interactivity, and modern AI-driven ideas.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#pricing">Start building</a>
-              <a class="btn btn-secondary" href="#features">Explore platform</a>
+              <a class="primary-button" href="#projects">Explore My Work</a>
+              <a class="secondary-button" href="#about">Read My Bio</a>
             </div>
-            <div class="hero-meta">
-              <span>AI-generated components in seconds</span>
-              <span>Version-controlled system changes</span>
-              <span>Exports for web and mobile teams</span>
+            <div class="hero-stats">
+              <article class="hero-stat glass-card">
+                <span>Projects</span>
+                <strong>12+</strong>
+              </article>
+              <article class="hero-stat glass-card">
+                <span>Focus</span>
+                <strong>AI + Front-end</strong>
+              </article>
+              <article class="hero-stat glass-card">
+                <span>Experience Style</span>
+                <strong>Interactive & Premium</strong>
+              </article>
             </div>
           </div>
 
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="container">
-          <div class="section-header">
-            <div data-reveal>
-              <div class="section-kicker">Core platform</div>
-              <h2 class="section-title">Everything your system needs to move faster.</h2>
-            </div>
-            <p class="section-copy" data-reveal style="--delay: 120ms;">
-              From token governance to AI-powered generation, DesignKit centralizes the workflows professional teams
-              rely on to keep product UI consistent, documented, and ready to scale.
-            </p>
-          </div>
-
-          <div class="features-grid">
-            <article class="glass-card feature-card" data-reveal>
-              <div class="feature-icon">TK</div>
-              <h3>Centralized design tokens</h3>
-              <p>Manage color, spacing, typography, radius, and motion tokens in one source of truth with platform-aware previews.</p>
-              <div class="feature-list">
-                <span>Visual token editor</span>
-                <span>Theme and mode support</span>
-                <span>Web and mobile export pipelines</span>
-              </div>
-            </article>
-            <article class="glass-card feature-card" data-reveal style="--delay: 90ms;">
-              <div class="feature-icon">UI</div>
-              <h3>Reusable component library</h3>
-              <p>Build components with live documentation, usage examples, variants, and adoption data for every team.</p>
-              <div class="feature-list">
-                <span>Variant and prop management</span>
-                <span>Documentation built-in</span>
-                <span>Component analytics</span>
-              </div>
-            </article>
-            <article class="glass-card feature-card" data-reveal style="--delay: 180ms;">
-              <div class="feature-icon">AI</div>
-              <h3>AI component generator</h3>
-              <p>Turn prompts into production-ready components that inherit your token system, naming rules, and accessibility standards.</p>
-              <div class="feature-list">
-                <span>Prompt-to-code workflows</span>
-                <span>Auto-generated docs</span>
-                <span>Design-system-aware outputs</span>
-              </div>
-            </article>
-            <article class="glass-card feature-card" data-reveal style="--delay: 270ms;">
-              <div class="feature-icon">RT</div>
-              <h3>Team collaboration and versioning</h3>
-              <p>Collaborate in real time, review updates, track history, and ship changes confidently with built-in version control.</p>
-              <div class="feature-list">
-                <span>Presence and live editing</span>
-                <span>Approvals and release notes</span>
-                <span>Rollback-friendly history</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="pricing">
-        <div class="container">
-          <div class="section-header">
-            <div data-reveal>
-              <div class="section-kicker">Pricing</div>
-              <h2 class="section-title">Flexible plans for growing design teams.</h2>
-            </div>
-            <p class="section-copy" data-reveal style="--delay: 120ms;">
-              Start with a shared foundation, unlock AI generation and advanced analytics as your system expands,
-              and bring enterprise governance online when the org is ready.
-            </p>
-          </div>
-
-          <div class="pricing-grid">
-            <article class="glass-card pricing-card" data-reveal>
-              <div class="pricing-top">
-                <div>
-                  <h3>Starter</h3>
-                  <p>For individuals and early-stage teams building their first system.</p>
-                </div>
-                <span class="pill">Popular for pilots</span>
-              </div>
-              <div class="price"><strong>$19</strong><span>/seat/mo</span></div>
-              <div class="pricing-features">
-                <span>Core token management</span>
-                <span>Up to 25 components</span>
-                <span>Basic docs and exports</span>
-                <span>Email support</span>
-              </div>
-              <a class="btn btn-secondary" href="#footer">Choose Starter</a>
-            </article>
-
-            <article class="glass-card pricing-card popular" data-reveal style="--delay: 120ms;">
-              <div class="pricing-top">
-                <div>
-                  <h3>Pro</h3>
-                  <p>For product teams shipping shared UI across multiple surfaces.</p>
-                </div>
-                <span class="pill">Best value</span>
-              </div>
-              <div class="price"><strong>$59</strong><span>/seat/mo</span></div>
-              <div class="pricing-features">
-                <span>Unlimited tokens and components</span>
-                <span>AI component generation</span>
-                <span>Real-time collaboration</span>
-                <span>Analytics and advanced exports</span>
-              </div>
-              <a class="btn btn-primary" href="#footer">Start Pro Trial</a>
-            </article>
-
-            <article class="glass-card pricing-card" data-reveal style="--delay: 240ms;">
-              <div class="pricing-top">
-                <div>
-                  <h3>Enterprise</h3>
-                  <p>For large organizations with strict governance, security, and scale.</p>
-                </div>
-                <span class="pill">Custom</span>
-              </div>
-              <div class="price"><strong>Custom</strong><span>annual</span></div>
-              <div class="pricing-features">
-                <span>SSO, permissions, and approvals</span>
-                <span>Dedicated workspaces</span>
-                <span>Audit logs and release controls</span>
-                <span>Premium onboarding and support</span>
-              </div>
-              <a class="btn btn-secondary" href="#footer">Talk to Sales</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="testimonials">
-        <div class="container">
-          <div class="section-header">
-            <div data-reveal>
-              <div class="section-kicker">Testimonials</div>
-              <h2 class="section-title">Trusted by teams building polished products at scale.</h2>
-            </div>
-            <p class="section-copy" data-reveal style="--delay: 120ms;">
-              DesignKit is built for the way modern product organizations work: shared ownership,
-              fast iteration, and obsessive consistency from concept through release.
-            </p>
-          </div>
-
-          <div class="testimonial-grid">
-            <article class="glass-card testimonial-card" data-reveal>
-              <p class="quote">
-                "We replaced three disconnected tools with one system. DesignKit gave our design and engineering teams
-                the same language, the same tokens, and a much faster release cycle."
-              </p>
-              <div class="person">
-                <div class="person-avatar">SK</div>
-                <div><span class="name">Sofia Kim</span><span class="role">Head of Design, Northstar</span></div>
-              </div>
-            </article>
-
-            <article class="glass-card testimonial-card" data-reveal style="--delay: 120ms;">
-              <p class="quote">
-                "The AI generator feels like it actually understands our system. It outputs components that already fit
-                our token model, docs standards, and engineering constraints."
-              </p>
-              <div class="person">
-                <div class="person-avatar">DR</div>
-                <div><span class="name">Daniel Reyes</span><span class="role">Staff Engineer, Arcwell</span></div>
-              </div>
-            </article>
-
-            <article class="glass-card testimonial-card" data-reveal style="--delay: 240ms;">
-              <p class="quote">
-                "Collaboration, analytics, exports, and version control are all in one place. It feels less like a tool
-                and more like the operating system for our design system."
-              </p>
-              <div class="person">
-                <div class="person-avatar">ML</div>
-                <div><span class="name">Mina Laurent</span><span class="role">VP Product, Ferra</span></div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="cta-banner glass-card" data-reveal>
-            <div>
-              <h3>Bring your design system, docs, and teams into one premium workspace.</h3>
+          <div class="hero-visual reveal" style="--delay: 140ms;">
+            <div class="hero-panel glass-card">
+              <p class="panel-label">Profile Snapshot</p>
+              <h3>Rich Manana</h3>
               <p>
-                Create a design system that feels organized from day one, grows with every release, and stays aligned across product, design, and engineering.
+                Hi, I'm Rich Manana, a developer building interactive and modern web experiences with HTML, CSS, JavaScript, Python, and AI tools.
               </p>
+              <div class="panel-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <small>Open to projects, collaborations, and creative digital work.</small>
             </div>
-            <a class="btn btn-primary" href="#footer">Book a demo</a>
           </div>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About</p>
+            <h2>Building futuristic experiences with clarity, motion, and AI thinking.</h2>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-card glass-card reveal">
+              <div class="about-avatar-ring">
+                <div class="about-avatar-core">RM</div>
+              </div>
+              <div>
+                <h3>Professional Bio</h3>
+                <p>
+                  Hi, I’m Rich Manana — a developer building interactive, futuristic web experiences using AI and front-end technologies.
+                </p>
+              </div>
+            </article>
+
+            <article class="about-card glass-card reveal" style="--delay: 100ms;">
+              <h3>Skills Matrix</h3>
+              <div class="skills-list">
+                <button type="button" class="skill-pill">HTML</button>
+                <button type="button" class="skill-pill">CSS</button>
+                <button type="button" class="skill-pill">JavaScript</button>
+                <button type="button" class="skill-pill">Python</button>
+                <button type="button" class="skill-pill">AI Tools</button>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-bar"><span>HTML</span><i style="--fill: 96%"></i></div>
+                <div class="skill-bar"><span>CSS</span><i style="--fill: 93%"></i></div>
+                <div class="skill-bar"><span>JavaScript</span><i style="--fill: 88%"></i></div>
+                <div class="skill-bar"><span>Python</span><i style="--fill: 78%"></i></div>
+                <div class="skill-bar"><span>AI Tools</span><i style="--fill: 84%"></i></div>
+              </div>
+            </article>
+
+            <article class="about-card glass-card reveal" style="--delay: 180ms;">
+              <h3>AI Assistant</h3>
+              <p class="assistant-copy">Ask about Rich, skills, and projects.</p>
+              <div class="assistant-panel">
+                <button type="button" class="question-chip" data-assistant-question="Who is Rich?">Who is Rich?</button>
+                <button type="button" class="question-chip" data-assistant-question="What does he build?">What does he build?</button>
+                <button type="button" class="question-chip" data-assistant-question="What tech does he use?">What tech does he use?</button>
+                <p id="assistantReply">Rich builds premium front-end experiences with a strong AI and interaction design edge.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Interactive builds designed to impress recruiters, clients, and collaborators.</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card glass-card reveal" data-project="weather">
+              <div class="project-image-wrap">
+                <img src="./assets/images/weather-app.png" alt="Weather AI App screenshot">
+              </div>
+              <div class="project-copy">
+                <h3>Weather AI App</h3>
+                <p>Smart weather app with dynamic visuals and real-time forecasts.</p>
+                <span>HTML, CSS, JavaScript</span>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-project="studio" style="--delay: 100ms;">
+              <div class="project-image-wrap">
+                <img src="./assets/images/ai-studio.jpeg" alt="AI Studio project screenshot">
+              </div>
+              <div class="project-copy">
+                <h3>AI Studio</h3>
+                <p>Creative digital studio concept with bold editorial structure and futuristic presentation.</p>
+                <span>HTML, CSS, JavaScript</span>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-project="trading" style="--delay: 180ms;">
+              <div class="project-image-wrap">
+                <img src="./assets/images/trading-site.png" alt="Trading site screenshot">
+              </div>
+              <div class="project-copy">
+                <h3>Digital Studio for Trading</h3>
+                <p>Interactive trading platform with dashboards and real-time analytics.</p>
+                <span>HTML, CSS, JavaScript</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="github-stats glass-card reveal">
+            <article>
+              <span>Featured Projects</span>
+              <strong>3</strong>
+            </article>
+            <article>
+              <span>Activity</span>
+              <strong>Consistent Builder</strong>
+            </article>
+            <article>
+              <span>Top Technologies</span>
+              <strong>HTML, CSS, JavaScript, Python</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="container contact-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something modern, interactive, and unforgettable.</h2>
+          </div>
+
+          <article class="contact-card glass-card reveal" style="--delay: 100ms;">
+            <p>Available for freelance builds, collaboration, and product design work.</p>
+            <a href="mailto:rich@example.com">rich@example.com</a>
+            <a href="https://github.com/richnmanana-web" target="_blank" rel="noreferrer">github.com/richnmanana-web</a>
+          </article>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer" id="footer">
-      <div class="container">
-        <div class="footer-grid" data-reveal>
-          <div class="footer-brand">
-            <a class="brand" href="#top" aria-label="DesignKit home">
-              <span class="brand-mark" aria-hidden="true"></span>
-              <span>DesignKit</span>
-            </a>
-            <p>
-              DesignKit helps professional teams build, manage, and scale premium design systems with AI, live collaboration,
-              robust documentation, and exports across every platform they ship.
-            </p>
-            <form class="newsletter">
-              <input type="email" placeholder="Email address for product updates" aria-label="Email address">
-              <button class="btn btn-primary" type="submit">Join newsletter</button>
-            </form>
-          </div>
-
-          <div class="footer-links">
-            <div class="footer-column">
-              <strong>Platform</strong>
-              <a href="#features">Features</a>
-              <a href="#pricing">Pricing</a>
-              <a href="#testimonials">Customers</a>
-              <span>Changelog</span>
-            </div>
-            <div class="footer-column">
-              <strong>Resources</strong>
-              <span>Documentation</span>
-              <span>API Reference</span>
-              <span>Guides</span>
-              <span>Status</span>
-            </div>
-            <div class="footer-column">
-              <strong>Company</strong>
-              <span>About</span>
-              <span>Careers</span>
-              <span>Security</span>
-              <span>Contact</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="footer-bottom">
-          <span>&copy; 2026 DesignKit. Built for modern design system teams.</span>
-          <span>Design faster. Ship consistently. Scale beautifully.</span>
-        </div>
-      </div>
-    </footer>
   </div>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.18 });
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-backdrop" data-close-modal></div>
+    <div class="project-modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" aria-label="Close modal" data-close-modal>&times;</button>
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow">Project Overview</p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <div class="modal-tech" id="modalTech"></div>
+        <div class="modal-actions">
+          <a id="modalGithub" class="primary-button" href="#" target="_blank" rel="noreferrer">View on GitHub</a>
+          <a id="modalDemo" class="secondary-button" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    document.querySelectorAll("[data-reveal]").forEach((element) => {
-      observer.observe(element);
-    });
-
-    document.querySelector(".newsletter")?.addEventListener("submit", (event) => {
-      event.preventDefault();
-    });
-  </script>
+  <script type="module" src="./script.js"></script>
 </body>
 </html>
-
